@@ -9,7 +9,7 @@
 <body>
   <main>
     <h1>Cadastro de Produto</h1>
-    <form id="Produto" novalidate>
+    <form id="formProduto" novalidate>
       
       <label for="nome">Nome do produto:</label>
       <input type="text" id="nome" placeholder="Ex: Camiseta">
@@ -26,10 +26,10 @@
       <label for="categoria">Categoria:</label>
       <select id="categoria">
         <option value="">Selecione uma categoria</option>
-        <option value="eletronicos">Eletrônicos</option>
+        <option value="eletronicos">Moveis</option>
         <option value="roupas">Roupas</option>
-        <option value="alimentos">Alimentos</option>
-        <option value="casa">Casa e Decoração</option>
+        <option value="alimentos">Decorações</option>
+      
       </select>
       <span class="msg-erro" id="erro-categoria"></span>
 
@@ -46,7 +46,7 @@
         <label for="promocao">Em promoção</label>
       </div>
 
-      <label for="desconto">desconto:</label>
+      <label for="desconto">% de desconto:</label>
       <input type="number" id="desconto" placeholder="1 a 90" disabled>
       <span class="msg-erro" id="erro-desconto"></span>
 
