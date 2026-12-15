@@ -1,18 +1,17 @@
 body {
   font-family: Arial, sans-serif;
-  background-color: body {
-  font-family: Arial, sans-serif;
-  background-color: #f2f2f2;
+  background-color: rgb(228, 230, 167);
   margin: 0;
   padding: 20px;
 }
 
 main {
-  background-color: rgb(195, 253, 200);
+  background-color: rgb(169, 233, 140);
   max-width: 500px;
   margin: 0 auto;
   padding: 25px;
-  border-radius: 10px;
+  border-radius: 33px;
+
 }
 
 h1 {
@@ -25,13 +24,15 @@ label {
   margin-top: 15px;
   margin-bottom: 5px;
   font-weight: bold;
+
+  
 }
 
 input, select {
   width: 100%;
   padding: 10px;
   border: 1px solid #ccc;
-  border-radius: 6px;
+  border-radius: 33px;
   box-sizing: border-box;
   font-size: 15px;
 }
@@ -43,91 +44,7 @@ input, select {
   background-color: #2563eb;
   color: white;
   border: none;
-  border-radius: 8px;
-  font-size: 16px;
-  cursor: pointer;
-}
-
-#btnEnviar:hover {
-  background-color: #1d4ed8;
-}
-
-.erro {
-  border: 2px solid red !important;
-}
-
-.msg-erro {
-  color: red;
-  font-size: 13px;
-  display: block;
-  margin-top: 4px;
-}
-
-#mensagem-sucesso {
-  color: green;
-  font-weight: bold;
-  text-align: center;
-  margin-top: 15px;
-  background-color: #dcfce7;
-  padding: 10px;
-  border-radius: 6px;
-}
-
-.linha-check {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  margin-top: 15px;
-}
-
-.linha-check input {
-  width: auto;
-}
-
-.linha-check label {
-  margin: 0;
-}
-  margin: 0;
-  padding: 20px;
-}
-
-main {
-  background-color: rgb(195, 253, 200);
-  max-width: 500px;
-  margin: 0 auto;
-  padding: 25px;
-  border-radius: 10px;
-}
-
-h1 {
-  text-align: center;
-  color: #333;
-}
-
-label {
-  display: block;
-  margin-top: 15px;
-  margin-bottom: 5px;
-  font-weight: bold;
-}
-
-input, select {
-  width: 100%;
-  padding: 10px;
-  border: 1px solid #ccc;
-  border-radius: 6px;
-  box-sizing: border-box;
-  font-size: 15px;
-}
-
-#btnEnviar {
-  width: 100%;
-  margin-top: 20px;
-  padding: 12px;
-  background-color: #2563eb;
-  color: white;
-  border: none;
-  border-radius: 8px;
+  border-radius: 33px;
   font-size: 16px;
   cursor: pointer;
 }
