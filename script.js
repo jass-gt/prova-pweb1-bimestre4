@@ -3,7 +3,7 @@ const promocao = document.getElementById("promocao");
 const descontoInput = document.getElementById("desconto");
 const msgSucesso = document.getElementById("mensagem-sucesso");
 
-// Habilita / desabilita desconto
+
 promocao.addEventListener("change", function() {
   descontoInput.disabled = !promocao.checked;
   if (!promocao.checked) {
@@ -14,7 +14,7 @@ promocao.addEventListener("change", function() {
 });
 
 form.addEventListener("submit", function(event) {
-  event.preventDefault(); // Não recarrega a página
+  event.preventDefault(); 
   let valido = true;
   msgSucesso.textContent = "";
   msgSucesso.style.display = "none";
@@ -32,7 +32,7 @@ form.addEventListener("submit", function(event) {
     campo.classList.remove("erro");
   }
 
-  // 1. Nome - obrigatório, mínimo 3 caracteres
+ 
   const nome = document.getElementById("nome").value.trim();
   if (nome === "") {
     mostrarErro("nome", "erro-nome", "O campo Nome do produto é obrigatório.");
@@ -42,7 +42,7 @@ form.addEventListener("submit", function(event) {
     limparErro("nome", "erro-nome");
   }
 
-  // 2. Preço - obrigatório, número maior que zero
+
   const precoValor = document.getElementById("preco").value;
   const preco = Number(precoValor);
   if (precoValor === "") {
@@ -53,7 +53,7 @@ form.addEventListener("submit", function(event) {
     limparErro("preco", "erro-preco");
   }
 
-  // 3. Quantidade - inteiro maior ou igual a zero
+
   const qtdValor = document.getElementById("quantidade").value;
   const qtd = Number(qtdValor);
   if (qtdValor === "") {
@@ -64,7 +64,6 @@ form.addEventListener("submit", function(event) {
     limparErro("quantidade", "erro-quantidade");
   }
 
-  // 4. Categoria - obrigatório escolher uma
   const categoria = document.getElementById("categoria").value;
   if (categoria === "") {
     mostrarErro("categoria", "erro-categoria", "Selecione uma Categoria.");
@@ -72,7 +71,7 @@ form.addEventListener("submit", function(event) {
     limparErro("categoria", "erro-categoria");
   }
 
-  // 5. SKU - obrigatório, formato AAA-9999
+
   const sku = document.getElementById("sku").value.trim().toUpperCase();
   document.getElementById("sku").value = sku;
   const regexSKU = /^[A-Z]{3}-\d{4}$/;
@@ -84,7 +83,6 @@ form.addEventListener("submit", function(event) {
     limparErro("sku", "erro-sku");
   }
 
-  // 6. Data de validade - obrigatória e futura
   const validadeValor = document.getElementById("validade").value;
   if (validadeValor === "") {
     mostrarErro("validade", "erro-validade", "O campo Data de validade é obrigatório.");
@@ -99,7 +97,6 @@ form.addEventListener("submit", function(event) {
     }
   }
 
-  // 7. Desconto - se promoção marcada, obrigatório 1 a 90
   if (promocao.checked) {
     const descValor = descontoInput.value;
     const desc = Number(descValor);
@@ -114,7 +111,7 @@ form.addEventListener("submit", function(event) {
     limparErro("desconto", "erro-desconto");
   }
 
-  // Sucesso só se tudo estiver válido
+
   if (valido) {
     msgSucesso.textContent = `Produto "${nome}" cadastrado com sucesso!`;
     msgSucesso.style.display = "block";
