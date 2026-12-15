@@ -1,1 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro de Produto</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Cadastro de Produto</h1>
+    <form id="formProduto" novalidate>
+      
+      <label for="nome">Nome do produto:</label>
+      <input type="text" id="nome" placeholder="Ex: Camiseta">
+      <span class="msg-erro" id="erro-nome"></span>
 
+      <label for="preco">Preço (R$):</label>
+      <input type="number" id="preco" step="0.01" placeholder="Ex: 49.90">
+      <span class="msg-erro" id="erro-preco"></span>
+
+      <label for="quantidade">Quantidade em estoque:</label>
+      <input type="number" id="quantidade" placeholder="Ex: 10">
+      <span class="msg-erro" id="erro-quantidade"></span>
+
+      <label for="categoria">Categoria:</label>
+      <select id="categoria">
+        <option value="">Selecione uma categoria</option>
+        <option value="eletronicos">Eletrônicos</option>
+        <option value="roupas">Roupas</option>
+        <option value="alimentos">Alimentos</option>
+        <option value="casa">Casa e Decoração</option>
+      </select>
+      <span class="msg-erro" id="erro-categoria"></span>
+
+      <label for="sku">Código (SKU):</label>
+      <input type="text" id="sku" placeholder="Ex: CAM-1234" maxlength="8">
+      <span class="msg-erro" id="erro-sku"></span>
+
+      <label for="validade">Data de validade:</label>
+      <input type="date" id="validade">
+      <span class="msg-erro" id="erro-validade"></span>
+
+      <div class="linha-check">
+        <input type="checkbox" id="promocao">
+        <label for="promocao">Em promoção</label>
+      </div>
+
+      <label for="desconto">desconto:</label>
+      <input type="number" id="desconto" placeholder="1 a 90" disabled>
+      <span class="msg-erro" id="erro-desconto"></span>
+
+      <button type="submit" id="btnEnviar">Cadastrar Produto</button>
+      <p id="mensagem-sucesso"></p>
+    </form>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
